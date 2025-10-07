@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proyecto 3 – HTML + Tailwind CSS + JavaScript</title>
+  
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body class="bg-gray-50">
+  <header class="py-6 bg-white border-b mb-6">
+    <div style="max-width: 1100px; margin: 0 auto; padding: 0 16px;">
+      <h1 style="margin:0;">Proyecto 3 – HTML + Tailwind CSS + JavaScript</h1>
+      <p style="margin:6px 0 0 0;">Puerto sugerido: <strong>8083</strong> (mapeado a 80 en el contenedor)</p>
+    </div>
+  </header>
+
+  <div class="container mx-auto max-w-5xl p-4">
+
+    <div class="bg-white rounded-2xl shadow p-5 mb-5">
+      <div class="row" style="display:flex; gap:16px; flex-wrap:wrap;">
+        <div style="flex:1; min-width:260px;">
+          <label class="block text-sm font-semibold mb-1" for="baseUrl">Base URL:</label>
+          <input id="baseUrl" class="w-full p-3 rounded-xl border" value="https://todoapitest.juansegaliz.com" placeholder="https://dominio.com">
+          <small>Path usado: <code>/todos</code></small>
+        </div>
+        <div style="flex:1; min-width:260px;">
+          <p style="margin:0;"><strong>Notas:</strong></p>
+          <ul style="margin:0 0 0 20px; padding:0;">
+            <li>Usa html tailwind y JavaScript</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow p-5 mb-5">
+      <h2>1) Listar todos</h2>
+      <button id="btnList" class="px-4 py-2 rounded-xl shadow hover:opacity-90 transition bg-blue-600 text-white font-medium">Listar</button>
+      <pre id="outList" class="w-full p-3 rounded-xl border bg-gray-50 overflow-auto" style="min-height:120px;"></pre>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow p-5 mb-5">
+      <h2>2) Consultar por ID</h2>
+      <div style="display:flex; gap:12px; align-items:center; flex-wrap:wrap;">
+        <input id="getId" class="w-full p-3 rounded-xl border" placeholder="ID">
+        <button id="btnGet" class="px-4 py-2 rounded-xl shadow hover:opacity-90 transition bg-blue-600 text-white font-medium">Consultar</button>
+      </div>
+      <pre id="outGet" class="w-full p-3 rounded-xl border bg-gray-50 overflow-auto" style="min-height:120px;"></pre>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow p-5 mb-5">
+      <h2>3) Crear</h2>
+      <p>Proporcione el JSON del nuevo recurso:</p>
+      <textarea id="createBody" class="w-full p-3 rounded-xl border font-mono" rows="6">{"title":"Mi tarea","completed":false}</textarea>
+      <div style="margin-top:12px;">
+        <button id="btnCreate" class="px-4 py-2 rounded-xl shadow hover:opacity-90 transition bg-blue-600 text-white font-medium">Crear</button>
+      </div>
+      <pre id="outCreate" class="w-full p-3 rounded-xl border bg-gray-50 overflow-auto" style="min-height:120px;"></pre>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow p-5 mb-5">
+      <h2>4) Actualizar</h2>
+      <div style="display:flex; gap:12px; align-items:center; flex-wrap:wrap;">
+        <input id="updateId" class="w-full p-3 rounded-xl border" placeholder="ID">
+      </div>
+      <p>Proporcione el JSON actualizado del recurso:</p>
+      <textarea id="updateBody" class="w-full p-3 rounded-xl border font-mono" rows="6">{"title":"Mi tarea editada","completed":true}</textarea>
+      <div style="margin-top:12px;">
+        <button id="btnUpdate" class="px-4 py-2 rounded-xl shadow hover:opacity-90 transition bg-blue-600 text-white font-medium">Actualizar</button>
+      </div>
+      <pre id="outUpdate" class="w-full p-3 rounded-xl border bg-gray-50 overflow-auto" style="min-height:120px;"></pre>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow p-5 mb-5">
+      <h2>5) Eliminar</h2>
+      <div style="display:flex; gap:12px; align-items:center; flex-wrap:wrap;">
+        <input id="deleteId" class="w-full p-3 rounded-xl border" placeholder="ID">
+        <button id="btnDelete" class="px-4 py-2 rounded-xl shadow hover:opacity-90 transition bg-blue-600 text-white font-medium">Eliminar</button>
+      </div>
+      <pre id="outDelete" class="w-full p-3 rounded-xl border bg-gray-50 overflow-auto" style="min-height:120px;"></pre>
+    </div>
+
+  </div>
+
+  <script defer src="app.js"></script>
+</body>
+</html>

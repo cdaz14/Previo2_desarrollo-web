@@ -1,0 +1,7 @@
+version: "3.8"
+services:
+  proyecto2-html-bootstrap-js:
+  image: cdaz14/proyecto2-html-bootstrap-js:latest
+    ports:
+      - "8082:80"
+    restart: unless-stopped

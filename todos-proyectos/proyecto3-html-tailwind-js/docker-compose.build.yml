@@ -1,0 +1,8 @@
+version: "3.8"
+services:
+  proyecto3-html-tailwind-js:
+    build: .
+    image: tu_usuario_dockerhub/proyecto3-html-tailwind-js:latest
+    ports:
+      - "8083:80"
+    restart: unless-stopped

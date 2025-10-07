@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proyecto 2 – HTML + Bootstrap + JavaScript</title>
+  
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body class="bg-light">
+  <header class="py-4 bg-white border-bottom mb-4">
+    <div style="max-width: 1100px; margin: 0 auto; padding: 0 16px;">
+      <h1 style="margin:0;">Proyecto 2 – HTML + Bootstrap + JavaScript</h1>
+      <p style="margin:6px 0 0 0;">Puerto sugerido: <strong>8082</strong> (mapeado a 80 en el contenedor)</p>
+    </div>
+  </header>
+
+  <div class="container my-4">
+
+    <div class="card shadow-sm mb-4">
+      <div class="row" style="display:flex; gap:16px; flex-wrap:wrap;">
+        <div style="flex:1; min-width:260px;">
+          <label class="form-label fw-semibold" for="baseUrl">Base URL:</label>
+          <input id="baseUrl" class="form-control" value="https://todoapitest.juansegaliz.com" placeholder="https://dominio.com">
+          <small>Path usado: <code>/todos</code></small>
+        </div>
+        <div style="flex:1; min-width:260px;">
+          <p style="margin:0;"><strong>Notas:</strong></p>
+          <ul style="margin:0 0 0 20px; padding:0;">
+            <li>usa html bootstrap y JavaScript</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="card shadow-sm mb-4">
+      <h2>1) Listar todos</h2>
+      <button id="btnList" class="btn btn-primary">Listar</button>
+      <pre id="outList" class="form-control" style="min-height:120px;"></pre>
+    </div>
+
+    <div class="card shadow-sm mb-4">
+      <h2>2) Consultar por ID</h2>
+      <div style="display:flex; gap:12px; align-items:center; flex-wrap:wrap;">
+        <input id="getId" class="form-control" placeholder="ID">
+        <button id="btnGet" class="btn btn-primary">Consultar</button>
+      </div>
+      <pre id="outGet" class="form-control" style="min-height:120px;"></pre>
+    </div>
+
+    <div class="card shadow-sm mb-4">
+      <h2>3) Crear</h2>
+      <p>Proporcione el JSON del nuevo recurso:</p>
+      <textarea id="createBody" class="form-control" rows="6">{"title":"Mi tarea","completed":false}</textarea>
+      <div style="margin-top:12px;">
+        <button id="btnCreate" class="btn btn-primary">Crear</button>
+      </div>
+      <pre id="outCreate" class="form-control" style="min-height:120px;"></pre>
+    </div>
+
+    <div class="card shadow-sm mb-4">
+      <h2>4) Actualizar</h2>
+      <div style="display:flex; gap:12px; align-items:center; flex-wrap:wrap;">
+        <input id="updateId" class="form-control" placeholder="ID">
+      </div>
+      <p>Proporcione el JSON actualizado del recurso:</p>
+      <textarea id="updateBody" class="form-control" rows="6">{"title":"Mi tarea editada","completed":true}</textarea>
+      <div style="margin-top:12px;">
+        <button id="btnUpdate" class="btn btn-primary">Actualizar</button>
+      </div>
+      <pre id="outUpdate" class="form-control" style="min-height:120px;"></pre>
+    </div>
+
+    <div class="card shadow-sm mb-4">
+      <h2>5) Eliminar</h2>
+      <div style="display:flex; gap:12px; align-items:center; flex-wrap:wrap;">
+        <input id="deleteId" class="form-control" placeholder="ID">
+        <button id="btnDelete" class="btn btn-primary">Eliminar</button>
+      </div>
+      <pre id="outDelete" class="form-control" style="min-height:120px;"></pre>
+    </div>
+
+  </div>
+
+  <script defer src="app.js"></script>
+</body>
+</html>

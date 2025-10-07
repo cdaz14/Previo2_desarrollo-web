@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proyecto 1 – HTML + CSS + JavaScript</title>
+  
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body class="">
+  <header class="header">
+    <div style="max-width: 1100px; margin: 0 auto; padding: 0 16px;">
+      <h1 style="margin:0;">Proyecto 1 – HTML + CSS + JavaScript</h1>
+      <p style="margin:6px 0 0 0;">Puerto sugerido: <strong>8081</strong> (mapeado a 80 en el contenedor)</p>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <div class="card">
+      <div class="row" style="display:flex; gap:16px; flex-wrap:wrap;">
+        <div style="flex:1; min-width:260px;">
+          <label class="label" for="baseUrl">Base URL:</label>
+          <input id="baseUrl" class="input" value="https://todoapitest.juansegaliz.com" placeholder="https://dominio.com">
+          <small>Path usado: <code>/todos</code></small>
+        </div>
+        <div style="flex:1; min-width:260px;">
+          <p style="margin:0;"><strong>Notas:</strong></p>
+          <ul style="margin:0 0 0 20px; padding:0;">
+            <li>usa html css y JavaScript</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>1) Listar todos</h2>
+      <button id="btnList" class="btn">Listar</button>
+      <pre id="outList" class="pre" style="min-height:120px;"></pre>
+    </div>
+
+    <div class="card">
+      <h2>2) Consultar por ID</h2>
+      <div style="display:flex; gap:12px; align-items:center; flex-wrap:wrap;">
+        <input id="getId" class="input" placeholder="ID">
+        <button id="btnGet" class="btn">Consultar</button>
+      </div>
+      <pre id="outGet" class="pre" style="min-height:120px;"></pre>
+    </div>
+
+    <div class="card">
+      <h2>3) Crear</h2>
+      <p>Proporcione el JSON del nuevo recurso:</p>
+      <textarea id="createBody" class="textarea" rows="6">{"title":"Mi tarea","completed":false}</textarea>
+      <div style="margin-top:12px;">
+        <button id="btnCreate" class="btn">Crear</button>
+      </div>
+      <pre id="outCreate" class="pre" style="min-height:120px;"></pre>
+    </div>
+
+    <div class="card">
+      <h2>4) Actualizar</h2>
+      <div style="display:flex; gap:12px; align-items:center; flex-wrap:wrap;">
+        <input id="updateId" class="input" placeholder="ID">
+      </div>
+      <p>Proporcione el JSON actualizado del recurso:</p>
+      <textarea id="updateBody" class="textarea" rows="6">{"title":"Mi tarea editada","completed":true}</textarea>
+      <div style="margin-top:12px;">
+        <button id="btnUpdate" class="btn">Actualizar</button>
+      </div>
+      <pre id="outUpdate" class="pre" style="min-height:120px;"></pre>
+    </div>
+
+    <div class="card">
+      <h2>5) Eliminar</h2>
+      <div style="display:flex; gap:12px; align-items:center; flex-wrap:wrap;">
+        <input id="deleteId" class="input" placeholder="ID">
+        <button id="btnDelete" class="btn">Eliminar</button>
+      </div>
+      <pre id="outDelete" class="pre" style="min-height:120px;"></pre>
+    </div>
+
+  </div>
+
+  <script defer src="app.js"></script>
+</body>
+</html>
